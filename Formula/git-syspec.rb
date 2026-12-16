@@ -3,26 +3,26 @@
 class GitSyspec < Formula
   desc "Git-native, language-agnostic CLI extension for syncing canonical specs with code repos (1:N)"
   homepage "https://github.com/andreac998/Git-SySpec"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/andreac998/Git-SySpec/releases/download/v#{version}/git-syspec_#{version}_darwin_arm64.tar.gz"
-      sha256 "06dd5e5c98ccdc54472b7dec9e3082609e9cf07cdedf65e22904c2e70eb1ac08"
+      sha256 "6758dc9819b3a0e8c95ad6db1875095a3186fb97807a47907042e95ba9832937"
     else
       url "https://github.com/andreac998/Git-SySpec/releases/download/v#{version}/git-syspec_#{version}_darwin_amd64.tar.gz"
-      sha256 "ab880683f786995fd36a72fe8a04a009c840a9ccdb7ef42a8981130c4366cb4e"
+      sha256 "398ce7af842b70e7b012764c1d443b98852411b1db8455f1e1217f66c14cbfa1"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/andreac998/Git-SySpec/releases/download/v#{version}/git-syspec_#{version}_linux_arm64.tar.gz"
-      sha256 "c1afff9b7dba7992cc672599e61c8ef83e9a63583afb6e50e7f75ea6b2ae7770"
+      sha256 "226113e5792b9a3e60062a7088dba443177740a46c393fda233c73810d8698af"
     else
       url "https://github.com/andreac998/Git-SySpec/releases/download/v#{version}/git-syspec_#{version}_linux_amd64.tar.gz"
-      sha256 "2533f150d97ca5b1a2eecf7ff9bab8cb712e7b2163c5b1fb307e68fea6573d61"
+      sha256 "4fff5c0d710e9e4a15e9fc3e84662e178b36f62d9b36a6b389aaa19ec3c37959"
     end
   end
 
